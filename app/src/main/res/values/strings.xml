@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">KaigorodovMD_02_02</string>
+    <string name="GeoFig">Геометрические фигуры</string>
+    <string name="danie">Введите данные для расчета</string>
+    <string name="Result">Результат расчета</string>
+    <string name="Back">Вернуться назад</string>
+</resources>
